@@ -1,8 +1,5 @@
 # Alman Külliyatı (alman-kulliyati)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <p align="center">
   <img src="assets/images/banner_alman_kulliyati.jpg" alt="Alman Külliyatı Banner" width="100%">
 </p>
